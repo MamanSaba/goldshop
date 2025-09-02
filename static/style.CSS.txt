@@ -1,0 +1,9 @@
+body {
+    font-family: tahoma, sans-serif;
+    text-align: center;
+    background-color: #fffbea;
+    color: #444;
+}
+h1 {
+    color: goldenrod;
+}
